@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 各サンプルの生成物
+*/output/
+*/input/*.xlsx
+
+# 環境変数
+.env
+
+# OS
+.DS_Store
